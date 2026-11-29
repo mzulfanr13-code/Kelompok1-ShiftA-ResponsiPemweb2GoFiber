@@ -8,7 +8,7 @@ Backend menggunakan Go Fiber v3, GORM, dan MySQL dengan autentikasi JWT. Fronten
 
 | Nama | NIM | Job desk | Endpoint / halaman yang dikerjakan |
 |------|-----|----------|-------------------------------------|
-| Nursyafika | H1H024023 | utentikasi, middleware (JWT dan pembatasan hak akses Admin/Member), config, validasi, dan error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
+| Nursyafika | H1H024023 | Autentikasi, middleware (JWT dan pembatasan hak akses Admin/Member), config, validasi, dan error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
 | Anggota 2 | H1H0240x | CRUD Kategori | `/api/kategori`, `kategori.html` |
 | Anggota 3 | H1H0240x | CRUD Buku (relasi Preload, pagination, pencarian, filter) | `/api/buku`, `buku.html` |
 | Anggota 4 | H1H0240x | CRUD Peminjaman (transaksi stok, pembatasan per pengguna) | `/api/peminjaman`, `peminjaman.html` |
