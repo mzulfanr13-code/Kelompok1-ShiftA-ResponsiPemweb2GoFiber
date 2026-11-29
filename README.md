@@ -68,10 +68,11 @@ perpustakaan-mini/
     └── js/
         ├── app.js
         └── config.js
+```text
 
-### Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
-### 1\. Persiapan Database
+### 1. Persiapan Database
 
 Pastikan MySQL sudah berjalan.
 
@@ -81,7 +82,7 @@ sql
 CREATE DATABASE perpustakaan;
 
 
-### 2\. Menjalankan Backend
+### 2. Menjalankan Backend
 
 Masuk ke direktori backend:
 
@@ -115,7 +116,7 @@ text
 http://127.0.0.1:3000/api/status
 
 
-### 3\. Menjalankan Frontend
+### 3. Menjalankan Frontend
 
 Buka folder proyek menggunakan Visual Studio Code.
 
@@ -160,7 +161,7 @@ Akun berikut digunakan dalam pengujian lokal:
 
 Kata sandi tidak dicantumkan dalam README publik.
 
-### Dokumentasi API
+## Dokumentasi API
 
 Semua endpoint menggunakan prefix `/api`.
 
@@ -170,13 +171,13 @@ http
 Authorization: Bearer <token>
 
 
-### 1\. Status API
+### 1. Status API
 
 | Method | Endpoint    | Keterangan           | Auth  |
 | ------ | ----------- | -------------------- | ----- |
 | GET    | /api/status | Memeriksa status API | Tidak |
 
-### 2\. Autentikasi
+### 2. Autentikasi
 
 | Method | Endpoint             | Keterangan                                  | Auth  |
 | ------ | -------------------- | ------------------------------------------- | ----- |
@@ -185,7 +186,7 @@ Authorization: Bearer <token>
 | GET    | /api/auth/profil     | Mendapatkan profil pengguna                 | Ya    |
 | POST   | /api/auth/logout     | Logout dengan menghapus token di sisi klien | Ya    |
 
-### 3\. Kategori
+### 3. Kategori
 
 | Method | Endpoint          | Keterangan              | Hak akses        |
 | ------ | ----------------- | ----------------------- | ---------------- |
@@ -195,7 +196,7 @@ Authorization: Bearer <token>
 | PUT    | /api/kategori/:id | Mengubah kategori       | Admin            |
 | DELETE | /api/kategori/:id | Menghapus kategori      | Admin            |
 
-### 4\. Buku
+### 4\ Buku
 
 | Method | Endpoint      | Keterangan          | Hak akses        |
 | ------ | ------------- | ------------------- | ---------------- |
@@ -205,7 +206,7 @@ Authorization: Bearer <token>
 | PUT    | /api/buku/:id | Mengubah data buku  | Admin            |
 | DELETE | /api/buku/:id | Menghapus buku      | Admin            |
 
-### 5\. Peminjaman
+### 5. Peminjaman
 
 | Method | Endpoint            | Keterangan                                               | Hak akses        |
 | ------ | ------------------- | -------------------------------------------------------- | ---------------- |
@@ -215,7 +216,7 @@ Authorization: Bearer <token>
 | PUT    | /api/peminjaman/:id | Mengubah status peminjaman dan menyesuaikan stok         | Admin            |
 | DELETE | /api/peminjaman/:id | Menghapus data peminjaman                                | Admin            |
 
-### Pengujian
+## Pengujian
 
 Pengujian yang telah dilakukan selama pengerjaan proyek:
 
