@@ -68,7 +68,7 @@ perpustakaan-mini/
     └── js/
         ├── app.js
         └── config.js
-```text
+```
 
 ## Cara Menjalankan Aplikasi
 
