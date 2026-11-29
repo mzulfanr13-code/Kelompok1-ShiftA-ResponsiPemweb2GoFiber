@@ -8,7 +8,7 @@ Backend menggunakan Go Fiber v3, GORM, dan MySQL dengan autentikasi JWT. Fronten
 
 | Nama | NIM | Job desk | Endpoint / halaman yang dikerjakan |
 |------|-----|----------|-------------------------------------|
-| Nursyafika | H1H024023 | Autentikasi, middleware (JWT, role), config, validasi, error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
+| Nursyafika | H1H024023 | utentikasi, middleware (JWT dan pembatasan hak akses Admin/Member), config, validasi, dan error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
 | Anggota 2 | H1H0240x | CRUD Kategori | `/api/kategori`, `kategori.html` |
 | Anggota 3 | H1H0240x | CRUD Buku (relasi Preload, pagination, pencarian, filter) | `/api/buku`, `buku.html` |
 | Anggota 4 | H1H0240x | CRUD Peminjaman (transaksi stok, pembatasan per pengguna) | `/api/peminjaman`, `peminjaman.html` |
@@ -70,9 +70,9 @@ perpustakaan-mini/
         └── config.js
 ```
 
-## Cara Menjalankan Aplikasi
+### Cara Menjalankan Aplikasi
 
-### 1. Persiapan Database
+### 1\. Persiapan Database
 
 Pastikan MySQL sudah berjalan.
 
@@ -82,7 +82,7 @@ sql
 CREATE DATABASE perpustakaan;
 
 
-### 2. Menjalankan Backend
+### 2\. Menjalankan Backend
 
 Masuk ke direktori backend:
 
@@ -90,7 +90,7 @@ bash
 cd backend
 
 
-Salin `.env.example` menjadi `.env`, kemudian sesuaikan konfigurasi database dan JWT.
+Salin .env.example menjadi .env, kemudian sesuaikan konfigurasi database dan JWT.
 
 Instal dependensi:
 
@@ -116,7 +116,7 @@ text
 http://127.0.0.1:3000/api/status
 
 
-### 3. Menjalankan Frontend
+### 3\. Menjalankan Frontend
 
 Buka folder proyek menggunakan Visual Studio Code.
 
@@ -161,9 +161,9 @@ Akun berikut digunakan dalam pengujian lokal:
 
 Kata sandi tidak dicantumkan dalam README publik.
 
-## Dokumentasi API
+### Dokumentasi API
 
-Semua endpoint menggunakan prefix `/api`.
+Semua endpoint menggunakan prefix /api.
 
 Header autentikasi:
 
@@ -171,13 +171,13 @@ http
 Authorization: Bearer <token>
 
 
-### 1. Status API
+### 1\. Status API
 
 | Method | Endpoint    | Keterangan           | Auth  |
 | ------ | ----------- | -------------------- | ----- |
 | GET    | /api/status | Memeriksa status API | Tidak |
 
-### 2. Autentikasi
+### 2\. Autentikasi
 
 | Method | Endpoint             | Keterangan                                  | Auth  |
 | ------ | -------------------- | ------------------------------------------- | ----- |
@@ -186,7 +186,7 @@ Authorization: Bearer <token>
 | GET    | /api/auth/profil     | Mendapatkan profil pengguna                 | Ya    |
 | POST   | /api/auth/logout     | Logout dengan menghapus token di sisi klien | Ya    |
 
-### 3. Kategori
+### 3\. Kategori
 
 | Method | Endpoint          | Keterangan              | Hak akses        |
 | ------ | ----------------- | ----------------------- | ---------------- |
@@ -196,7 +196,7 @@ Authorization: Bearer <token>
 | PUT    | /api/kategori/:id | Mengubah kategori       | Admin            |
 | DELETE | /api/kategori/:id | Menghapus kategori      | Admin            |
 
-### 4\ Buku
+### 4\. Buku
 
 | Method | Endpoint      | Keterangan          | Hak akses        |
 | ------ | ------------- | ------------------- | ---------------- |
@@ -206,7 +206,7 @@ Authorization: Bearer <token>
 | PUT    | /api/buku/:id | Mengubah data buku  | Admin            |
 | DELETE | /api/buku/:id | Menghapus buku      | Admin            |
 
-### 5. Peminjaman
+### 5\. Peminjaman
 
 | Method | Endpoint            | Keterangan                                               | Hak akses        |
 | ------ | ------------------- | -------------------------------------------------------- | ---------------- |
@@ -216,7 +216,7 @@ Authorization: Bearer <token>
 | PUT    | /api/peminjaman/:id | Mengubah status peminjaman dan menyesuaikan stok         | Admin            |
 | DELETE | /api/peminjaman/:id | Menghapus data peminjaman                                | Admin            |
 
-## Pengujian
+### Pengujian
 
 Pengujian yang telah dilakukan selama pengerjaan proyek:
 
@@ -272,13 +272,13 @@ bash
 go test ./...
 
 
-Perintah berhasil dijalankan, tetapi belum terdapat file pengujian otomatis (`[no test files]`).
+Perintah berhasil dijalankan, tetapi belum terdapat file pengujian otomatis ([no test files]).
 
 ### Catatan Keamanan
 
 * Password pengguna disimpan menggunakan hashing bcrypt.
 
-* Field password tidak disertakan dalam respons JSON (`json:"-"`).
+* Field password tidak disertakan dalam respons JSON (json:"-").
 
 * JWT digunakan untuk autentikasi pengguna.
 
@@ -292,7 +292,7 @@ Perintah berhasil dijalankan, tetapi belum terdapat file pengujian otomatis (`[n
 
 * Stok buku diperbarui melalui transaksi dan pembaruan stok bersyarat.
 
-* File `.env` tidak dimasukkan ke repository dan menggunakan `.env.example` sebagai contoh konfigurasi.
+* File .env tidak dimasukkan ke repository dan menggunakan .env.example sebagai contoh konfigurasi.
 
 ### Repository GitHub
 
