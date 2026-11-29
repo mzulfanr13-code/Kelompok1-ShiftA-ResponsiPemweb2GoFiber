@@ -7,7 +7,7 @@ Backend RESTful API **Go Fiber v3 + GORM**, autentikasi **JWT**, frontend HTML/C
 
 | Nama | NIM | Job desk | Endpoint / halaman yang dikerjakan |
 |------|-----|----------|-------------------------------------|
-| Anggota 1 | H1H02403 | Autentikasi, middleware (JWT, role), config, validasi, error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
+| Anggota 1 | H1H024023 | Autentikasi, middleware (JWT, role), config, validasi, error handler global | `/api/auth/*`, `login.html`, `register.html`, `index.html` |
 | Anggota 2 | H1H0240x | CRUD Kategori | `/api/kategori`, `kategori.html` |
 | Anggota 3 | H1H0240x | CRUD Buku (relasi Preload, pagination, pencarian, filter) | `/api/buku`, `buku.html` |
 | Anggota 4 | H1H0240x | CRUD Peminjaman (transaksi stok, pembatasan per pengguna) | `/api/peminjaman`, `peminjaman.html` |
